@@ -21,6 +21,17 @@ This is my first Python. I used NumPy to analyze student marks and Matplotlib to
 - Performance categorization
 - Final performance report
 
+## Data Visualizations
+
+### 1. Student Average Marks
+![Student Average Chart](images/student_average_chart.png)
+
+### 2. Subject-wise Average
+![Subject Average Chart](images/subject_average_chart.png)
+
+### 3. Highest vs Lowest Marks
+![Highest Lowest Chart](images/highest_lowest_chart.png)
+
 ## Project Structure
 ```text
 student-performance-analysis/
